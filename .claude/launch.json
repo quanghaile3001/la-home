@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "csbh-clone",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\pc\\AppData\\Local\\Temp\\claude\\925f1d99fa10b07c\\adc7e646-32da-4183-8567-92c5f0b8d8b3\\scratchpad\\serve.ps1", "-Root", "D:\\Documents\\Claude\\La Home\\chinh-sach-ban-hang-clone"],
+      "port": 8765
+    }
+  ]
+}
