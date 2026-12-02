@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "csbh-mac",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8766", "--directory", "/Users/quanghai3001/Documents/Claude/La Home/chinh-sach-ban-hang-clone"],
+      "port": 8766
+    }
+  ]
+}
