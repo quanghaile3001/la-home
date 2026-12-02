@@ -284,7 +284,10 @@ h2 em,h1 em{color:var(--gold-hi)}
   .hero-title{font-size:clamp(36px,10.6vw,56px);margin:22px 0 24px}
   .hero-title .line:nth-child(3){padding-left:.5em}
   .hero-media img{object-position:62% center}
-  .hero::before{background:linear-gradient(0deg,rgba(0,72,73,.97) 0%,rgba(0,72,73,.7) 45%,rgba(0,72,73,.35) 75%,rgba(0,72,73,.55) 100%)}
+  .hero::before{background:linear-gradient(0deg,rgba(0,72,73,.97) 0%,rgba(0,72,73,.86) 45%,rgba(0,72,73,.74) 75%,rgba(0,72,73,.8) 100%)}
+  .hero-title{text-shadow:0 2px 18px rgba(0,40,41,.55)}
+  .hero-title em{text-shadow:none;filter:drop-shadow(0 2px 10px rgba(0,40,41,.7))}
+  .hero-intro{color:#eef6f5;text-shadow:0 1px 8px rgba(0,40,41,.6)}
   .hero-cta{margin-top:30px}
   .hero-cta .btn{flex:1 1 100%}
   .hero-stats>div{padding:20px 14px 24px}
