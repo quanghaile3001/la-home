@@ -180,7 +180,8 @@ h2 em,h1 em{color:var(--gold-hi)}
 .gift h3{font-family:var(--display);font-weight:400;font-size:clamp(58px,5.6vw,88px);line-height:1;margin-top:14px;color:var(--deep)}
 .gift h3 .gold-text{background:linear-gradient(175deg,#c9a25f,#8d6835);-webkit-background-clip:text;background-clip:text}
 .gift h3 small{display:block;font-family:var(--body);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:10px}
-.gift h3.h3-text{font-size:clamp(38px,3.4vw,52px);line-height:1.1}
+.gift-body{container-type:inline-size}
+.gift h3.h3-text{font-size:min(52px,11cqw);line-height:1.1;white-space:nowrap}
 .gift ul{margin-top:22px;border-top:1px solid var(--line-light)}
 .gift li{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line-light);font-size:14px;color:#33494a}
 .gift li::before{content:"";width:6px;height:6px;transform:rotate(45deg);border:1px solid var(--gold-lo)}
