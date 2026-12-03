@@ -21,5 +21,15 @@
 - **Upload lên server:** đã cài khóa SSH từ MacBook lên server, Claude tự upload được (không cần mật khẩu). Mỗi lần sửa đều sao lưu file cũ trên server thành `index.html.bak-20261202`, `-2` … `-6`.
 - Site **không** tự cập nhật từ GitHub – đẩy code lên GitHub xong vẫn phải upload lên server.
 
+## 02/12/2026 tối (làm trên máy Windows)
+- Đã **xóa hẳn** thư mục `/chinh-sach-ban-hang-clone/` trên server (chỉ còn file `.htaccess` chuyển hướng). Link clone giờ báo 404; trang chính `/chinh-sach-ban-hang/` vẫn chạy bình thường.
+- Máy Windows upload bằng FTP (`curl --netrc`). Đổi mật khẩu FTP thì chạy `cap-nhat-mat-khau-ftp.ps1` để cập nhật `_netrc`.
+- Mật khẩu FTP đã bị dán vào chat → nên đổi trong trang quản trị hosting.
+- **Đơn đăng ký → Google Sheet "La home | Data list | Chính sách bán hàng" (tab Data list):** `submit.php` vẫn lưu đơn trên server như cũ, rồi gửi thêm 1 bản sang Apps Script.
+  - URL Web App + khóa bí mật nằm ở server `chinh-sach-ban-hang/private/sheet-config.php` (bị chặn truy cập). Bản trên máy ở `.secrets/` (không đưa lên GitHub).
+  - Code Apps Script: `.secrets/google-sheet-apps-script.gs`. Gửi lỗi thì ghi mã đơn vào `private/sheet-errors.log`.
+  - Bản `submit.php` trước khi sửa: `private/submit-before-sheet.php`.
+  - **UTM:** `assets/lead-v2.js` lấy utm_source/medium/campaign/term/content, gclid, fbclid từ URL, nhớ 30 ngày (lượt có UTM mới nhất được ưu tiên), kèm Trang đích + Referrer. Sheet có thêm 9 cột tương ứng. Bản `submit.php` trước khi thêm UTM: `private/submit-before-utm.php`.
+
 ### ⚠️ Việc bảo mật nên làm
 Mật khẩu **root** của server đã bị dán vào chat (và một mật khẩu khác lộ trên ảnh chụp Terminal). Nên **đổi mật khẩu root** – khóa SSH vẫn dùng được sau khi đổi.
