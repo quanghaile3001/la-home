@@ -31,5 +31,8 @@
   - Bản `submit.php` trước khi sửa: `private/submit-before-sheet.php`.
   - **UTM:** `assets/lead-v2.js` lấy utm_source/medium/campaign/term/content, gclid, fbclid từ URL, nhớ 30 ngày (lượt có UTM mới nhất được ưu tiên), kèm Trang đích + Referrer. Sheet có thêm 9 cột tương ứng. Bản `submit.php` trước khi thêm UTM: `private/submit-before-utm.php`.
 
+## 04/12/2026 (máy Windows)
+- **Mobile (≤640px): phần "Lựa chọn thanh toán" thành dạng xổ xuống** – bấm tên phương thức thì nội dung mở ngay bên dưới, mục khác tự đóng. Tablet/desktop vẫn dạng tab. File: `assets/luxe-v11.css`, `assets/luxe-v2.js`. Bản index trước khi đổi: server `private/index-before-accordion.html`.
+
 ### ⚠️ Việc bảo mật nên làm
 Mật khẩu **root** của server đã bị dán vào chat (và một mật khẩu khác lộ trên ảnh chụp Terminal). Nên **đổi mật khẩu root** – khóa SSH vẫn dùng được sau khi đổi.
